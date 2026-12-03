@@ -1,0 +1,1 @@
+# Compress a string (Example: aaabbc -> a3b2c1).
